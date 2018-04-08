@@ -4,5 +4,8 @@ Support for the different massaging frameworks and intent recognition apis is pr
 
 This project is still in alpha state, there are frequent api changes and it is therefor not production ready.
 
-[Core Concepts](CoreConcepts)
+#  License
+This project is licensed under the Apache License Version 2.0
+
+
 
